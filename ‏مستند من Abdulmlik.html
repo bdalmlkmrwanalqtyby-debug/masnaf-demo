@@ -1,0 +1,360 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مَصنف | نكهة جازان</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background: #f8f5ed;
+  color: #203b31;
+}
+
+header {
+  background: #173b30;
+  color: white;
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: #e6c58a;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 15px;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 490px;
+  padding: 70px 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: linear-gradient(90deg, #173b30, #285443);
+  color: white;
+}
+
+.hero span {
+  color: #e6c58a;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 43px;
+  line-height: 1.5;
+  max-width: 550px;
+}
+
+.hero p {
+  color: #e1e5dc;
+  line-height: 2;
+  margin: 15px 0 25px;
+  max-width: 450px;
+}
+
+.btn {
+  display: inline-block;
+  background: #e6c58a;
+  color: #173b30;
+  padding: 14px 28px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  width: fit-content;
+}
+
+section {
+  padding: 65px 8%;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  color: #777;
+  line-height: 2;
+  margin-bottom: 35px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 13px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px #00000010;
+  text-align: right;
+}
+
+.food {
+  height: 180px;
+  background: #e9dfcb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 65px;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #777;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.about {
+  background: #eae5d8;
+  line-height: 2.2;
+}
+
+footer {
+  background: #173b30;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+  line-height: 2;
+}
+
+@media (max-width: 650px) {
+  header {
+    padding: 18px 5%;
+  }
+
+  nav a {
+    margin-right: 7px;
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 420px;
+    padding: 55px 7%;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 50px 6%;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px #173b3025;
+}
+
+.btn {
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #f2d9a9;
+  transform: translateY(-3px);
+}
+
+.logo {
+  letter-spacing: 1px;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.hero h1 {
+  animation: appear 1s ease;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.food {
+  height: 210px;
+  overflow: hidden;
+  background: #e9dfcb;
+}
+
+.food img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card:hover .food img {
+  transform: scale(1.08);
+}
+
+.whatsapp-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 200;
+  background: #218c58;
+  color: white;
+  text-decoration: none;
+  padding: 15px 22px;
+  border-radius: 50px;
+  font-weight: bold;
+  box-shadow: 0 5px 20px #0003;
+  transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+  background: #176b42;
+  transform: translateY(-4px);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">مَصنف</div>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#menu">قائمة الطعام</a>
+    <a href="#about">قصتنا</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <span>أصالة المطبخ الجازاني</span>
+
+  <h1>نكهة من تراث جازان.. بطعم لا يُنسى</h1>
+
+  <p>
+    اكتشف عالم الأطباق الشعبية والنكهات الأصيلة،
+    واستمتع بتجربة مستوحاة من تراث منطقتنا.
+  </p>
+
+  <a href="#menu" class="btn">اكتشف قائمتنا</a>
+</div>
+
+<section id="menu">
+  <h2 class="section-title">من قائمة الطعام</h2>
+  <p class="subtitle">
+    مجموعة من الأطباق المقترحة لعرضها في نموذج الموقع.
+  </p>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="food">
+  <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80" alt="طبق طعام">
+</div>
+      <div class="card-content">
+        <h3>المغش</h3>
+        <p>طبق شعبي بطابع جازاني أصيل.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="food">
+  <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80" alt="وجبة طعام">
+</div>
+      <div class="card-content">
+        <h3>الأرز الشعبي</h3>
+        <p>نكهات مستوحاة من المطبخ المحلي.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="food">
+  <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80" alt="طبق تقليدي">
+</div>
+      <div class="card-content">
+        <h3>الأطباق التقليدية</h3>
+        <p>تشكيلة مقترحة من الأكلات الشعبية.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2 class="section-title">حكاية النكهة</h2>
+  <p>
+    نحتفي في هذا التصميم التجريبي بتراث جازان
+    وأطباقها الشعبية، ونقدم تجربة رقمية
+    تجمع بين الأصالة والتصميم العصري.
+  </p>
+</section>
+
+<footer>
+  <h2>مَصنف</h2>
+  <p>نموذج تصميم تجريبي غير رسمي</p>
+  <p>جميع الحقوق محفوظة © 2026</p>
+</footer>
+
+
+<a class="whatsapp-btn"
+   href="https://wa.me/966500000000"
+   target="_blank">
+  تواصل معنا عبر واتساب
+</a>
+
+<section class="info">
+  <h2>زورونا واكتشفوا النكهة</h2>
+  <p>نموذج تجريبي يعرض تجربة تصميم لمطعم مَصنف.</p>
+  <p>📍 الموقع: جازان – مثال توضيحي</p>
+  <p>🕒 أوقات العمل: تُحدد بالتنسيق مع المطعم</p>
+  <small>جميع المعلومات المعروضة تجريبية وغير رسمية.</small>
+</section>
+</body>
+</html>
