@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+< lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigitalVerse | متجر المنتجات الرقمية الاحترافي</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- Google Fonts - Tajawal -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<>
+<!-- ================= INTRO ================= -->
+
+<div id="intro">
+
+    <!-- وميض الشاشة -->
+    <div id="flash"></div>
+
+    <!-- البرق (سنرسمه لاحقاً) -->
+    <svg id="lightning" viewBox="0 0 400 600">
+
+        <path id="bolt"
+            d="M200 0
+               L180 110
+               L215 110
+               L165 250
+               L225 250
+               L170 430
+               L235 430
+               L200 600"/>
+
+    </svg>
+
+    <!-- الشعار -->
+    <h1 id="introLogo">
+        Digital<span>Verse</span>
+    </h1>
+
+    <!-- طبقة الجسيمات -->
+    <div id="particles"></div>
+
+</div>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+        <button class="menu-btn" id="menuBtn" aria-label="القائمة">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div class="logo">
+            <a href="#">Digital<span>Verse</span></a>
+        </div>
+
+        <nav class="navbar">
+            <a href="#" class="active">الرئيسية</a>
+            <a href="#products">المنتجات</a>
+            <a href="#categories">الأقسام</a>
+            <a href="#about">من نحن</a>
+            <a href="#contact">تواصل معنا</a>
+        </nav>
+
+        <div class="header-icons">
+            <button class="icon-btn" id="searchToggleBtn" aria-label="بحث">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+            <button class="icon-btn" id="wishlistBtn" aria-label="المفضلة">
+                <i class="fa-regular fa-heart"></i>
+                <span class="badge" id="wishlistCount">0</span>
+            </button>
+            <button class="icon-btn" id="cartBtn" aria-label="سلة التسوق">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="badge" id="cartCount">0</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- القائمة الجانبية للموبايل -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#">🏠 الرئيسية</a>
+        <a href="#products">📦 المنتجات</a>
+        <a href="#categories">📂 الأقسام</a>
+        <a href="#about">ℹ️ من نحن</a>
+        <a href="#contact">📞 تواصل معنا</a>
+    </div>
+
+    <!-- سلة التسوق الجانبية -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2><i class="fa-solid fa-cart-shopping"></i> سلة التسوق</h2>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div id="cartItems" class="cart-items-container">
+            <p class="empty-cart-text">السلة فارغة حالياً</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                الإجمالي: <span id="cartTotal">0</span> ر.س
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">إتمام الشراء عبر واتساب</button>
+        </div>
+    </div>
+
+    <!-- شريط البحث المنبثق -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="ابحث عن كتاب، كود برمجي، أو تصميم...">
+            <button class="close-search" id="closeSearch">&times;</button>
+        </div>
+        <div class="live-search-results" id="searchResults"></div>
+    </div>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fa-solid fa-bolt"></i> منصة المنتجات الرقمية الأولى
+            </div>
+            <h1>
+                أفضل متجر <span>للمنتجات الرقمية</span> الاحترافية
+            </h1>
+            <p>
+                ارتقِ بمشاريعك مع نخبة الكتب الرقمية، الأكواد الجاهزة، والتصاميم الحصرية المصممة خصيصاً للمطورين والمبدعين.
+            </p>
+            <div class="hero-buttons">
+                <a href="#products" class="primary-btn">
+                    <i class="fa-solid fa-compass"></i> استكشف المنتجات
+                </a>
+                <a href="#categories" class="secondary-btn">
+                    <i class="fa-solid fa-layer-group"></i> تصفح الأقسام
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CATEGORIES ================= -->
+    <section class="categories-section" id="categories">
+        <div class="section-title">
+            <h2>الأقسام الرئيسية</h2>
+            <p>اختر القسم الذي يلبي احتياجاتك التقنية</p>
+        </div>
+        <div class="categories-container">
+  <div class="category-card" onclick="window.location.href='books.html'" style="cursor: pointer;">
+    <div class="cat-icon"><i class="fa-solid fa-book"></i></div>
+    <h3>الكتب الرقمية</h3>
+    <p>أفضل الكتب التعليمية والمراجع التقنية.</p>
+</div>
+
+    <div class="category-card" onclick="window.location.href='codes.html'" style="cursor: pointer;">
+    <div class="cat-icon"><i class="fa-solid fa-code"></i></div>
+    <h3>الأكواد البرمجية</h3>
+    <p>قوالب ومشاريع سورس كود جاهزة للاستخدام.</p>
+</div>
+
+      <div class="category-card" onclick="window.location.href='designs.html'" style="cursor: pointer;">
+    <div class="cat-icon"><i class="fa-solid fa-cube"></i></div>
+    <h3>التصاميم والأيقونات</h3>
+    <p>ملفات PSD، نماذج ثلاثية الأبعاد وأيقونات.</p>
+</div>
+
+        </div>
+    </section>
+
+    <!-- ================= PRODUCTS ================= -->
+    <section class="products-section" id="products">
+        <div class="section-title">
+            <h2>المنتجات المميزة</h2>
+            <p>أحدث الإصدارات الرقمية عالية الجودة</p>
+        </div>
+        <div class="products-container">
+
+            <!-- المنتج الأول -->
+            <div class="product-card" data-id="1" data-category="books" data-price="29">
+                <button class="favorite-btn" aria-label="أضف للمفضلة">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/book.jpg" alt="كتاب احتراف البرمجة" onerror="this.src='https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=500&q=80'">
+                    <span class="product-tag">كتب</span>
+                </div>
+                <h3 class="product-title">كتاب احتراف البرمجة</h3>
+                <p class="product-desc">تعلم HTML و CSS و JavaScript من الصفر وحتى الاحتراف بمشاريع عملية.</p>
+                <div class="product-footer-info">
+                    <div class="product-price">29 <span>ر.س</span></div>
+                </div>
+                <div class="product-buttons">
+                    <button class="preview-btn">
+                        <i class="fa-solid fa-eye"></i> معاينة
+                    </button>
+                    <button class="add-to-cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> أضف للسلة
+                    </button>
+                </div>
+            </div>
+
+            <!-- المنتج الثاني -->
+            <div class="product-card" data-id="2" data-category="codes" data-price="59">
+                <button class="favorite-btn" aria-label="أضف للمفضلة">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/code.jpg" alt="قالب متجر إلكتروني" onerror="this.src='https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=500&q=80'">
+                    <span class="product-tag">أكواد</span>
+                </div>
+                <h3 class="product-title">قالب متجر إلكتروني</h3>
+                <p class="product-desc">متجر احترافي متكامل متوافق مع جميع الأجهزة وبتصميم نيون جذاب.</p>
+                <div class="product-footer-info">
+                    <div class="product-price">59 <span>ر.س</span></div>
+                </div>
+                <div class="product-buttons">
+                    <button class="preview-btn">
+                        <i class="fa-solid fa-eye"></i> معاينة
+                    </button>
+                    <button class="add-to-cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> أضف للسلة
+                    </button>
+                </div>
+            </div>
+
+            <!-- المنتج الثالث -->
+            <div class="product-card" data-id="3" data-category="designs" data-price="39">
+                <button class="favorite-btn" aria-label="أضف للمفضلة">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/design.jpg" alt="حزمة أيقونات ثلاثية الأبعاد" onerror="this.src='https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=500&q=80'">
+                    <span class="product-tag">تصميم</span>
+                </div>
+                <h3 class="product-title">حزمة أيقونات ثلاثية الأبعاد</h3>
+                <p class="product-desc">أكثر من 300 أيقونة احترافية ثلاثية الأبعاد عالية الدقة لواجهات المستخدم.</p>
+                <div class="product-footer-info">
+                    <div class="product-price">39 <span>ر.س</span></div>
+                </div>
+                <div class="product-buttons">
+                    <button class="preview-btn">
+                        <i class="fa-solid fa-eye"></i> معاينة
+                    </button>
+                    <button class="add-to-cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> أضف للسلة
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= ABOUT & FEATURES ================= -->
+    <section class="features-section" id="about">
+        <div class="section-title">
+            <h2>لماذا تختار DigitalVerse؟</h2>
+            <p>نقدم لك تجربة تسوق رقمية آمنة وموثوقة</p>
+        </div>
+        <div class="features-container">
+            <div class="feature-box">
+                <i class="fa-solid fa-bolt"></i>
+                <h3>تحميل فوري</h3>
+                <p>احصل على ملفاتك ومنتجاتك مباشرة بعد اتمام عملية الدفع.</p>
+            </div>
+            <div class="feature-box">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>جودة مضمونة</h3>
+                <p>منتجات تم اختبارها ومراجعتها بدقة لتلبي أعلى المعايير التقنية.</p>
+            </div>
+            <div class="feature-box">
+                <i class="fa-solid fa-headset"></i>
+                <h3>دعم فني مستمر</h3>
+                <p>فريق دعم متواجد لمساعدتك في حال واجهتك أي مشكلة برمجية.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <h2>Digital<span>Verse</span></h2>
+            <p>منصتك الموثوقة لاقتناء أفضل الأصول الرقمية البرمجية والتصميمية في العالم العربي.</p>
+            <div class="social-icons">
+                <a href="#" aria-label="Whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Tiktok"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+            </div>
+            <p class="copyright">© 2026 DigitalVerse - جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- نافذة المعاينة (Modal) -->
+    <div class="preview-modal" id="previewModal">
+        <div class="preview-content">
+            <button class="close-preview" id="closeModal">&times;</button>
+            <img id="previewImage" src="" alt="معاينة المنتج">
+            <h2 id="previewTitle"></h2>
+            <p id="previewDesc"></p>
+            <div id="previewPrice"></div>
+            <button class="buy-now-btn" id="modalBuyBtn">
+                <i class="fa-brands fa-whatsapp"></i> اطلب الآن عبر واتساب
+            </button>
+        </div>
+    </div>
